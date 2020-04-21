@@ -9,4 +9,4 @@
 ***
 * Manage our time better in general.
 * Need to research a project more to recognize what kind of tech stack we needed before starting the sprint. 
-* We had to learn PHP and PHPMyadmin in the middle of a sprint, which lessened the amount of work that was spent on our features.
+* We had to learn PHP and PHPMyadmin in the middle of this sprint, which lessened the amount of work that was spent on our features.
